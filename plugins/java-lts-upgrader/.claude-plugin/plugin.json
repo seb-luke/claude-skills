@@ -1,0 +1,22 @@
+{
+  "name": "java-lts-upgrader",
+  "version": "1.0.0",
+  "description": "Plan and execute a complete Java LTS migration for a Gradle or Maven service: upgrade Java + Spring Boot, align dependencies via BOMs, remediate CVEs, run SAST, update Docker/CI, modernize code, refresh docs, and open a PR. Asks which target LTS to use first.",
+  "author": {
+    "name": "Sebastian Luca"
+  },
+  "keywords": [
+    "java",
+    "jdk",
+    "lts",
+    "migration",
+    "upgrade",
+    "modernization",
+    "spring-boot",
+    "spring-cloud",
+    "gradle",
+    "maven",
+    "cve",
+    "sast"
+  ]
+}
